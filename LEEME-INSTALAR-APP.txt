@@ -1,0 +1,23 @@
+============================================================
+  LYRICFLOW C1 — APP OFFLINE (1,000 CANCIONES + AUDIO AUTO)
+============================================================
+
+1. USO INMEDIATO (PC / MAC / CELULAR):
+   - Descomprime el ZIP y abre "index.html" en Chrome, Edge o Safari.
+   - Las 1,000 canciones (A1 a C2), los 8 modos de práctica, el Puente
+     Visual ES->EN, la racha, las recompensas y el Glosario SRS
+     funcionan incluso sin internet.
+
+2. AUDIO REAL AUTOMÁTICO (SIN SUBIR MP3 MANUALES):
+   - Con conexión a internet, la app busca automáticamente pistas
+     completas de 3–5 min en Audius (streaming abierto legal) y
+     respalda al instante con previas oficiales de estudio (Apple/Deezer),
+     con velocidad 0.75x / 1x / 1.25x sin distorsión de tono.
+   - También puedes pulsar "Canciones Completas 3-5 min (Audius)" en
+     Explorar para escuchar pistas completas con voz real aquí mismo.
+
+3. INSTALAR COMO APP (PWA):
+   - Al alojar esta carpeta en cualquier servidor estático gratuito
+     HTTPS, el navegador ofrece "Instalar LyricFlow" para usarla como
+     aplicación independiente sin conexión.
+============================================================
